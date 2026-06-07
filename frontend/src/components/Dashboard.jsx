@@ -24,7 +24,7 @@ function Dashboard(){
      setLoading(true);
      
      try{
-       const res=await axios.post("http://localhost:8080/chat/ask",{ message: currentPrompt });
+       const res=await axios.post("https://ai-chatbot-eo7e.onrender.com/chat/ask",{ message: currentPrompt });
 
        const aiMessage = { role: "ai", text: res.data.reply };
        setMessages((prev) => [...prev, aiMessage]);
